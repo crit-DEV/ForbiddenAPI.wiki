@@ -11,6 +11,7 @@ Discord: discord.gg/wfZdgQUqhy
 ## How to Contribute
 Go to the discord and in suggestions, make one like this
 !CODED | _your suggestion here_
+
 The moderator team may ask you to get into a call, and especially if it would've been voted for the API anyway we would contact you.
 _**KEEP IN MIND. IN NO WAY ARE YOU ISSUED RECOMPENSE FOR YOUR CONTRIBUTION. I WOULD LIKE TO THANK THOSE WHO CONSIDER CONTRIBUTING TO THE PROJECT BY GIVING THEM ACCESS TO HELP CHANNELS WITH PROVEN DEVELOPERS AND JUST AN ALL AROUND BETTER EXPERIENCE IN THE COMMUNITY.**_
 
