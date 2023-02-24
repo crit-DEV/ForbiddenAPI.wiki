@@ -5,9 +5,5 @@ The moderator team may ask you to get into a call, especially if it was voted fo
 
 _**KEEP IN MIND. IN NO WAY ARE YOU ISSUED RECOMPENSE FOR YOUR CONTRIBUTION. I WOULD LIKE TO THANK THOSE WHO CONSIDER CONTRIBUTING TO THE PROJECT BY GIVING THEM ACCESS TO HELP CHANNELS WITH PROVEN DEVELOPERS AND JUST AN ALL-AROUND BETTER EXPERIENCE IN THE COMMUNITY.**_
 
-Link to tutorial on contributions: WILL GO HERE PLEASE REMIND ME TO MAKE THE VIDEO
-Link to tutorial on contributions: WILL GO HERE PLEASE REMIND ME TO MAKE THE VIDEO
-Link to tutorial on contributions: WILL GO HERE PLEASE REMIND ME TO MAKE THE VIDEO
-
 We thank you in advance for your generosity and contribution to the project. It makes our lives better and your lives easier.
 - Crit
